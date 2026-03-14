@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  --color-primary: #1A3A5F;
+  --color-accent: #C9A227;
+  --color-background: #FFFFFF;
+  --color-foreground: #222222;
+  --color-border: #E5E7EB;
+  
+  --color-muted: #f3f4f6;
+  --color-muted-foreground: #6b7280;
+}
+
+:root {
+  --background: #FFFFFF;
+  --foreground: #222222;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
